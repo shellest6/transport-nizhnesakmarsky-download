@@ -1,6 +1,7 @@
 {
-  "version": "1.1.5",
-  "url": "https://github.com/shellest6/transport-nizhnesakmarsky-download/releases/latest/download/Transport-Nizhnesakmarsky-Android.apk",
-  "sha256": "65bebf800704357afe768d89a4fb516dafd0af1da9e4228765e7359ec77d0a06",
-  "size": 51360269
+  "version": "1.1.7",
+  "url": "https://shellest6.github.io/transport-nizhnesakmarsky-download/release-assets/Transport-Nizhnesakmarsky-Android.apk",
+  "sha256": "7c1c86f4a4993fa43682c40cd493d32edf3b0a1a8a611d43026cb0a7b1be0a6a",
+  "size": 53069778,
+  "changes": "Исправлено сохранение напоминаний после перезапуска и проверка обновлений."
 }
