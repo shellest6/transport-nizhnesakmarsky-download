@@ -1,7 +1,7 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "url": "https://shellest6.github.io/transport-nizhnesakmarsky-download/release-assets/Transport-Nizhnesakmarsky-Android.apk",
-  "sha256": "5ab6be5bbfa69227e89ccefdf893c4d57b42042981f8d7a573e9d27bcee77344",
-  "size": 53135310,
-  "changes": "Исправлена очистка устаревших уведомлений Android и повторных напоминаний"
+  "sha256": "d5caf195ac4671d8ecfc20377c8047855d5928ce3938434ece558381c0416f8e",
+  "size": 53135314,
+  "changes": "Обновлено расписание Ларгуса: новые отправления из посёлка, со Старой остановки и от ТК «Север». По выходным Ларгус не работает."
 }
