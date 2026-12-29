@@ -5,7 +5,7 @@
   "display": "standalone",
   "background_color": "#f4f6fa",
   "theme_color": "#1b334b",
-  "description": "Расписание автобусов, Ларгуса, электричек и справочник Нижнесакмарского",
+  "description": "Расписание автобусов, электричек и справочник Нижнесакмарского",
   "orientation": "portrait-primary",
   "prefer_related_applications": false,
   "icons": [
